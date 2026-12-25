@@ -1,0 +1,23 @@
+SJMIT MED REMINDER — START HERE
+
+WHAT IS INCLUDED
+- index.html: Complete responsive medicine expiry reminder website.
+- No Firebase, npm, database setup, or account/login required.
+- Medicines are saved in this browser using Local Storage.
+- Dashboard, inventory, add/edit/delete, expiry status, calendar, activity log.
+- Browser notifications for medicines expiring within 7 days (while the website is open).
+
+HOW TO RUN
+1. Extract this ZIP file.
+2. Open the SJMIT-MED-REMINDER folder in Visual Studio Code.
+3. Open index.html.
+4. Right-click inside the file and choose "Open with Live Server".
+   If Live Server is not installed, install the VS Code extension named "Live Server".
+5. You can also double-click index.html to open it in your browser.
+
+IMPORTANT
+- This version does not use Firebase or require login.
+- Your data stays in the same browser/device. It does not sync between devices.
+- Clearing browser site data may delete saved medicines. Export/backup is not included.
+- Allow browser notifications when prompted. Alerts work only while the page is open.
+- Always verify expiry dates from the medicine's original packaging. This tool is a reminder, not medical advice.
